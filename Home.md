@@ -8,6 +8,9 @@ http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html
 with code at:
 http://www.antiprism.com/index.html
 
+specifically using: 
+http://www.antiprism.com/programs/geodesic.html
+
 
 Following DECam:
 ```unix
