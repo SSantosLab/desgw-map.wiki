@@ -10,7 +10,7 @@ specifically using the code at:
 http://www.antiprism.com/programs/geodesic.html
 
 
-#### For DECam:
+#### For DECam
 ```unix
 geodesic_tiling_pattern_npts17282.txt
 ```
