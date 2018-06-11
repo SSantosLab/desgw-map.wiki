@@ -8,7 +8,29 @@ http://www.antiprism.com/index.html
 
 specifically using the code at: 
 http://www.antiprism.com/programs/geodesic.html
+#### Setup
+Follow the steps for your machine on [www.antiprism.com](http://www.antiprism.com/download/index.html).
 
+In our case we used the `source code` and building instructions listed in the README:
+
+```unix
+Building
+--------
+
+These are instructions for building from a source tarball (see
+README.git for building fron the Antiprism Git Repository). They
+are not needed to run the Windows executables.
+
+Antiprism uses the Autotools build system. The programs can be
+built with
+
+   ./configure
+   make
+
+and installed with
+
+   sudo make install-strip
+```
 
 #### For DECam
 We use the tiling pattern from the [list of tiling patterns](http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html). 
