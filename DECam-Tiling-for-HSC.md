@@ -23,7 +23,7 @@ src/geodesic -c 2 -f 29 ico | src/off2crds | awk 'function acos2(a,h){return(ata
 ```
 
 #### For HSC
-For HSC we have to adopt a new tiling pattern. However the area per point is about `1.58?` for HSC, so we have to create a new tiling pattern using the mathematics above. We use the code corresponding to `18752` points on the sphere:
+For HSC we have to adopt a new tiling pattern. However the HSC tiling area is about `1.528`, so we have to create a new tiling pattern using the mathematics above. We use the code corresponding to `18752` points on the sphere:
 
 We create:
 ```unix
