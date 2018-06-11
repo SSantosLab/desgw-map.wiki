@@ -11,7 +11,7 @@ http://www.antiprism.com/index.html
 
 Following DECam:
 ```unix
-	geodesic_tiling_pattern_npts17282.txt
+geodesic_tiling_pattern_npts17282.txt
 ```
 which was created using:
 ```unix
@@ -20,7 +20,7 @@ src/geodesic -c 2 -f 29 ico | src/off2crds | awk 'function acos2(a,h){return(ata
 
 For HSC
 ```unix 
-         geodesic_tiling_pattern_npts27002.txt
+geodesic_tiling_pattern_npts27002.txt
 ```
 which was created using:
 ```unix
