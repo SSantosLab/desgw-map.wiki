@@ -2,10 +2,11 @@ Welcome to the desgw-map wiki!
 
 We need to replace the tiling pattern for DECam, now that DES is done.
 
-Adopt the mathematics that DECals and BLISS adopted:<br>
-http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html<br>
-with code at<br>
-http://www.antiprism.com/index.html<br>
+Adopt the mathematics that DECals and BLISS adopted:
+http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html
+
+with code at
+http://www.antiprism.com/index.html
 
 
 Following DECam:
