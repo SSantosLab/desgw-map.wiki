@@ -5,7 +5,7 @@ We need to replace the tiling pattern for DECam, now that DES is done.
 Adopt the mathematics that DECals and BLISS adopted:
 http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html
 
-with code at
+with code at:
 http://www.antiprism.com/index.html
 
 
