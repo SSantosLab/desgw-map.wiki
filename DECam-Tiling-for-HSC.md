@@ -1,5 +1,8 @@
 We need to replace the tiling pattern for DECam, now that HSC is done.
 
+Adopt the mathematics that DECals and BLISS adopted:
+http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html
+
 > The reference for these geodesic patterns is here:
 >   Hardin, R. H., Sloane, N. J. A., & Smith, W. D. 2001, Tables of Spherical Codes with Icosahedral Symmetry (Florham Park: AT&T Shannon Lab.)
 > For DECam I (David Schelgel) did a fairly thorough search of tiling patterns and offsets, and would be surprised
@@ -9,8 +12,7 @@ We need to replace the tiling pattern for DECam, now that HSC is done.
 > of sky with 3 or more coverings from 74.4% to 78.4%, but at a cost of 5.5% more tiles
 > (for an average covering of 3.16).
 
-Adopt the mathematics that DECals and BLISS adopted:
-http://www.mpe.mpg.de/~4most/4FS/geodesic_pattern_list.html
+
 
 with code at:
 http://www.antiprism.com/index.html
